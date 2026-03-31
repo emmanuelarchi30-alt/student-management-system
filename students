@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "emmanuel archibold",
+    "age": 17,
+    "course": "computer science",
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "name": "jose miguel",
+    "age": 19,
+    "course": "systems engineerring",
+    "status": "active"
+  }
+]
